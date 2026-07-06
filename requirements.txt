@@ -1,0 +1,7 @@
+faiss-cpu
+ipykernel
+jupyter
+numpy
+pandas
+sentence-transformers
+black[jupyter]
